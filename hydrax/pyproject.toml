@@ -24,7 +24,7 @@ dependencies = [
     "mujoco-mjx>=3.2.4",
     # Install mujoco_playground separately in editable mode:
     # pip install -e ../mujoco_playground
-    # "playground @ file:../mujoco_playground",
+    "playground @ file:../mujoco_playground",
 ]
 
 [project.optional-dependencies]
