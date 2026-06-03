@@ -19,12 +19,7 @@ conda activate hydrax  # Replace 'hydrax' with the environment name if different
 ```
 
 ### 2. MuJoCo Playground (uv)
-The `mujoco_playground` relies on `uv` for its virtual environment.
-```bash
-cd mujoco_playground
-uv sync
-source .venv/bin/activate
-```
+The `mujoco_playground` relies on `uv` for its virtual environment. Please refer to [mujoco_playground/README.md](mujoco_playground/README.md) for detailed installation instructions.
 
 ## Training the Franka Push Policy
 
