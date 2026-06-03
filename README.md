@@ -6,6 +6,26 @@ The repository is a unified project containing two main sub-components:
 - `mujoco_playground`: Our environment suite used for training the base RL policies.
 - `hydrax`: Our Sampling-based Predictive Control (SPC) framework used to run MPC with the trained RL policy acting as a prior.
 
+## Installation & Setup
+
+This repository requires setting up two distinct environments for its sub-components:
+
+### 1. Hydrax (Conda)
+The `hydrax` framework uses Conda for environment management.
+```bash
+cd hydrax
+conda env create -f environment.yml
+conda activate hydrax  # Replace 'hydrax' with the environment name if different
+```
+
+### 2. MuJoCo Playground (uv)
+The `mujoco_playground` relies on `uv` for its virtual environment.
+```bash
+cd mujoco_playground
+uv sync
+source .venv/bin/activate
+```
+
 ## Training the Franka Push Policy
 
 To train the base RL policy for the Franka pushing task, use the PPO training script provided in `mujoco_playground`:
@@ -39,7 +59,5 @@ python hydrax/examples/franka_push.py --geometry=tblock
 ```
 
 ## Structure
-
-* `Policy_guided_MPC.pdf` - The paper detailing the methodology.
 * `hydrax/` - Contains the MPC/SPC implementation and task definitions.
 * `mujoco_playground/` - Contains the environment definitions and RL training scripts.
