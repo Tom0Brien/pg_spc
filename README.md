@@ -11,12 +11,7 @@ The repository is a unified project containing two main sub-components:
 This repository requires setting up two distinct environments for its sub-components:
 
 ### 1. Hydrax (Conda)
-The `hydrax` framework uses Conda for environment management.
-```bash
-cd hydrax
-conda env create -f environment.yml
-conda activate hydrax  # Replace 'hydrax' with the environment name if different
-```
+The `hydrax` framework uses Conda for environment management. Please refer to [hydrax/README.md](hydrax/README.md) for detailed installation instructions.
 
 ### 2. MuJoCo Playground (uv)
 The `mujoco_playground` relies on `uv` for its virtual environment. Please refer to [mujoco_playground/README.md](mujoco_playground/README.md) for detailed installation instructions.
